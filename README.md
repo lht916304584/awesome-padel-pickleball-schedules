@@ -13,6 +13,7 @@ A curated, print-ready open-source collection of **zero-repeat-partner Padel Ame
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | **Padel Americano** | 8 | 2 | 7 | 0 | [8-Player 2-Court Sheet](./schedules/padel-americano-8-players-2-courts.md) | [Padel Americano Generator](https://courtbracket.com/padel-americano-generator?utm_source=github&utm_medium=awesome_schedules) |
 | **Padel Americano** | 12 | 3 | 11 | 0 | [12-Player 3-Court Sheet](./schedules/padel-americano-12-players-3-courts.md) | [Padel Americano Generator](https://courtbracket.com/padel-americano-generator?utm_source=github&utm_medium=awesome_schedules) |
+| **Padel Mexicano** | 8 | 2 | 7–8 | 0 | [8-Player 2-Court Mexicano Guide](./schedules/padel-mexicano-8-players-2-courts.md) | [Padel Mexicano Generator](https://courtbracket.com/padel-mexicano-generator?utm_source=github&utm_medium=awesome_schedules) |
 | **Pickleball Round Robin** | 12 | 3 | 11 | 0 | [12-Player 3-Court Mixer](./schedules/pickleball-round-robin-12-players-3-courts.md) | [Pickleball Round Robin Maker](https://courtbracket.com/pickleball-round-robin-generator?utm_source=github&utm_medium=awesome_schedules) |
 | **Pickleball Round Robin** | 16 | 4 | 15 | 0 | [16-Player 4-Court Mixer](./schedules/pickleball-round-robin-16-players-4-courts.md) | [Pickleball Round Robin Maker](https://courtbracket.com/pickleball-round-robin-generator?utm_source=github&utm_medium=awesome_schedules) |
 
